@@ -1,0 +1,5 @@
+{
+  "svelte.language-server.ls-path": "./node_modules/svelte-language-server/bin/server.js",
+  "svelte.enable-ts-plugin": true,
+  "typescript.tsdk": "./node_modules/typescript/lib"
+}

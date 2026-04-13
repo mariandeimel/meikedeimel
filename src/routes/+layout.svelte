@@ -9,9 +9,11 @@
 </script>
 
 <ParaglideJS {i18n}>
-  <AppNav />
-  <main>
-    {@render children()}
-  </main>
-  <AppFooter />
+  <div class="flex min-h-screen flex-col">
+    <AppNav />
+    <main class="flex-1 flex flex-col">
+      {@render children()}
+    </main>
+    <AppFooter />
+  </div>
 </ParaglideJS>

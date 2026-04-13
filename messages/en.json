@@ -15,7 +15,7 @@
   "hero_subtitle": "Handcrafted art by Meike",
   "intro_heading": "About the Artist",
   "intro_text": "Meike creates expressive works in mixed media — a fusion of texture, colour, and emotion. Each painting is a unique original, made with passion and craft.",
-  "works_heading": "Works",
+  "works_heading": "Artwork",
   "contact_heading": "Contact",
   "contact_intro": "Interested in a work or a commission? Write to me directly.",
   "contact_button": "Send Email",
@@ -24,5 +24,6 @@
   "lang_de": "DE",
   "lang_en": "EN",
   "commission_note": "Commission work on request",
-  "footer_copy": "© {year} Meike. All rights reserved."
+  "footer_copy": "© {year} Meike Deimel",
+  "footer_imprint": "Imprint"
 }

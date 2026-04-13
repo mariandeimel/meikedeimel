@@ -5,21 +5,20 @@
   import * as m from '$paraglide/messages';
   import { languageTag } from '$paraglide/runtime';
 
-  const heroImage = paintings[0].image;
   const locale = $derived(languageTag());
 </script>
 
 <svelte:head>
-  <title>Meike — Original Gemälde</title>
+  <title>Meike Deimel — Artworks</title>
 </svelte:head>
 
 <HeroSection
-  imageSrc={heroImage.src}
-  imageAlt={heroImage.alt[locale]}
+  imageSrc="https://picsum.photos/1600/900"
+  imageAlt="Hero image"
   title={m.works_heading()}
 />
 
-<div class="divide-y divide-gray-100">
+<div class="mx-auto max-w-[1440px]">
   {#each paintings as painting, index}
     <PaintingDetail {painting} {index} />
   {/each}

@@ -25,21 +25,20 @@
 </script>
 
 <article
-  id={painting.sold ? undefined : 'available'}
   class="flex flex-col {isEven ? 'md:flex-row' : 'md:flex-row-reverse'} min-h-[80vh]"
 >
   <!-- Image -->
-  <div class="w-full md:w-1/2 overflow-hidden bg-gray-soft">
+  <div class="w-full md:w-3/5 flex items-center px-8 py-16 md:px-16 md:py-24">
     <img
       src={painting.image.src}
       alt={getAlt(painting, locale)}
-      class="w-full h-full object-cover"
+      class="max-w-full max-h-[70vh] object-contain"
       loading="lazy"
     />
   </div>
 
   <!-- Details -->
-  <div class="w-full md:w-1/2 flex items-center justify-center px-10 py-16 md:py-24">
+  <div class="w-full md:w-2/5 flex items-center px-8 py-16 md:px-16 md:py-24">
     <div class="max-w-sm w-full space-y-8">
 
       <!-- Title -->

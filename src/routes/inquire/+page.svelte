@@ -7,7 +7,7 @@
 </script>
 
 <svelte:head>
-  <title>Anfragen — Meike</title>
+  <title>Inquire — Meike</title>
 </svelte:head>
 
 <section class="min-h-[80vh] flex items-center justify-center px-8">

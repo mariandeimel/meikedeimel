@@ -15,7 +15,7 @@
 </script>
 
 <nav class="fixed top-0 left-0 right-0 z-50 flex items-center justify-between px-8 py-5 bg-white">
-  <a href="/" class="font-script text-2xl tracking-wide select-none">Meike Deimel</a>
+  <a href="/" class="font-script text-2xl tracking-wide select-none bg-clip-text hover:text-transparent hover:[background-image:linear-gradient(to_right,#3b82f6,#8b5cf6,#d946ef,#f59e0b)] transition-all duration-300">Meike Deimel</a>
 
   <ul class="hidden md:flex items-center gap-10">
     {#each NAV_LINKS as link}
